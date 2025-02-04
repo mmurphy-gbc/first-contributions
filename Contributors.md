@@ -4,6 +4,7 @@
 - [sanjeev muddala](https://github.com/rohitsanjeev)
 - [Cesar](https://github.com/cesarslv)
 - [CAN](https://github.com/lawinpyae)
+- [Maaz Akukara](https://github.com/AkukaraMaaz)
 - [MCorneliussen]https://github.com/MCorneliussen
 - [Jorge Hecherat](https://github.com/Hechprad)
 - _Frontend Developer & Enthusiast 🚀_
