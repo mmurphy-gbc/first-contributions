@@ -1,5 +1,6 @@
 # Contributors
 
+- [Ellie](https://github.com/elliechhetri)
 - [Brahim](https://github.com/BrahimChatri)
 - [sanjeev muddala](https://github.com/rohitsanjeev)
 - [Cesar](https://github.com/cesarslv)
