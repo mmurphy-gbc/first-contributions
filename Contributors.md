@@ -1,3 +1,4 @@
+
 # Contributors
 
 - [Brahim](https://github.com/BrahimChatri)
@@ -20,6 +21,7 @@
 - Hello World, Happy Coding!!!![Akshar Rastogi](https://github.com/akshar99/)
 - [Saad Ahmed](https://github.com/MahbubHS) 🟢
 - [Jahin Ahnaf](https://github.com/jahin-ahnaf) / BANGLADESH
+- [Cherish Nwansi] (https://github.com/Cherishnwa) 
 - [Yash Mehetre](https://github.com/YashMehetre)
 - [Sandip Patel](https://github.com/slotify-dev)
 - [Ritik Verma](https://github.com/vritik907) 👈(ﾟヮﾟ 👈)
@@ -65,7 +67,6 @@
 - [Assalam ualikum from Abdul Basit](https://github.com/Abdulbasit110)
 - [Hi I am Zou Zixi](https://github.com/specter0714)
 - [Hi I am vijay prajapati](https://github.com/vijay-2005)
-
 - [Samarth Bedare](https://github.com/samarthbedare)
 - [Yeshu](https://www.youtube.com/watch?v=hB7CDrVnNCs)
 - [bugudiramu 👨‍💻](https://github.com/bugudiramu)
