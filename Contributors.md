@@ -298,6 +298,7 @@
 - [Sumit Pandey](https://github.com/SumitPandey08)
 - [Rushikesh Jadhav](https://github.com/Rushi543)
 - [Arindam Dinda](https://github.com/Arindam2003)
+- [Moksh Chhetri](..)
 - [EricccTaiwan](https://github.com/EricccTaiwan)
 - [Davide Rubinetti](https://github.com/davideruby)
 - [Daiwiik Harihar](https://github.com/daiv09)
