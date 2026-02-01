@@ -32,6 +32,7 @@
 - [Connor Sullivan](https://github.com/connorssullivan)
 - [Gabriel Costa](https://github.com/gabriel-oxx)
 - [Yenuganti Rahul](https://github.com/yenugantirahul)
+- [Ethan Dennis](https://github.com/EthanD42)
 - [Naw](https://github.com/nawni1491)
 - [Mahir Sharma] (https://github.com/Mahir-06)
 - [BlackKostia] (https://github.com/BlackKostia)
