@@ -1167,6 +1167,7 @@
 - [Akshat Shah](https://github.com/akshatshah811)
 - [Htut Oakkar](https://github.com/htutoakkar)
 - [K G Tint Swe](https://github.com/KG6605)
+- [Luis Tello] (https://github.com/Luistello87/first-contributions🧙🏽‍♂️👍)
 - [Aakash Srivastava](https://github.com/kayasthasky)
 - [nilesh sharma](https://github.com/nileshdsharma)
 - [Matt Blumenthal](https://github.com/matthewblu421)
