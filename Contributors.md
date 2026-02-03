@@ -50,6 +50,7 @@
 - [Medha](https://github.com/medss19)
 - [aries967](https://github.com/aries967)
 - [Martti Z](https://github.com/marttiil)
+- [Thien Doan](https://github.com/thiendoan1208)
 - [Mathdallas-code](https://github.com/Mathdallas-code)
 - [Zayar Linn](https://github.com/zayarlinnwebster)
 - [Gaddala Sathvik](https://github.com/sathvik73)
