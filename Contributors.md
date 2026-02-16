@@ -1330,6 +1330,7 @@
 - [Aniket Botre](https://github.com/Aniket200-ind)
 - [Harsha S](https://github.com/harsha-likes-to-code) ^\_^
 - [Rafal Jasielec](https://github.com/GHrjasielec)
+- [Derek Page](https://github.com/derekpage)
 - [Nitin Yadav](https://github.com/nitinya9av) </❤️>
 - [hg1414](https://github.com/hg1414)
 - [rbrickmn](https://github.com/rbrickmn)
